@@ -18,3 +18,10 @@ Python, PyTorch, SimpleBaseline (ResNet-50), CVAT, COCO format annotations.
 ## Status
 
 Code and the project report are being prepared for upload to this repo.
+
+## Files
+
+- `KeyPointDetection.ipynb`: the full notebook, from loading the COCO annotations to fine-tuning and prediction plots.
+- `Keypoint_Detection_Project_Report.pdf`: the team project report (Uddin, Subedi, Karki, December 2025).
+
+Headline results (PCK@5% 2.86% untrained, 83.93% after fine-tuning; horizontal flip test-time augmentation reduced PCK to 70.71%) are as reported in the team project report. The notebook shows a separate training run, which reached a best validation PCK of 88.57% at epoch 20 of 20.
